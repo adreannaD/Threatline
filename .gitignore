@@ -1,0 +1,25 @@
+
+# Unity-generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Build output folders
+Builds/
+Web-Build/
+
+# IDE-generated files
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.user
+*.suo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+Assets/_Recovery/
